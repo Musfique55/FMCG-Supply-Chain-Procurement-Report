@@ -1,4 +1,4 @@
-# FMCG Supply Chain & Procurement Reporting Automation
+# FMCG Supply Chain & Procurement Reporting 
 
 An Excel and Power Query project that simulates procurement and supply chain reporting for a food and beverage business using synthetic ERP-style data.
 
@@ -17,7 +17,7 @@ An Excel and Power Query project that simulates procurement and supply chain rep
 - [x] Procurement reporting across 1,000 purchase order lines
 - [x] Delivery status, outstanding quantities, overdue days and procurement value analysis
 - [x] Parameter-driven reporting cutoff date
-- [ ] Supplier performance and On Time In Full (OTIF) analysis — in progress
+- [ ] Supplier performance and On Time In Full (OTIF) analysis 
 - [ ] Inventory monitoring and material shortage analysis
 - [ ] Interactive Excel KPI dashboard
 
