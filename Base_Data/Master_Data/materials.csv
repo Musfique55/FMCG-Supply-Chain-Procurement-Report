@@ -1,0 +1,51 @@
+﻿MaterialID,MaterialName,Category,Unit,OpeningStockDate,OpeningStockQty,SafetyStockQty
+MAT001,Wheat flour,Grains & flour,kg,2026-09-01,773,402
+MAT002,Rice flour,Grains & flour,kg,2026-09-01,690,161
+MAT003,Corn flour,Grains & flour,kg,2026-09-01,331,153
+MAT004,Semolina,Grains & flour,kg,2026-09-01,530,208
+MAT005,Oat flakes,Grains & flour,kg,2026-09-01,253,125
+MAT006,Starch,Grains & flour,kg,2026-09-01,360,95
+MAT007,Rice grits,Grains & flour,kg,2026-09-01,676,242
+MAT008,Breadcrumbs,Grains & flour,kg,2026-09-01,315,121
+MAT009,Refined sugar,Sweeteners & additives,kg,2026-09-01,1085,390
+MAT010,Glucose powder,Sweeteners & additives,kg,2026-09-01,232,166
+MAT011,Dextrose,Sweeteners & additives,kg,2026-09-01,195,127
+MAT012,Salt,Sweeteners & additives,kg,2026-09-01,558,146
+MAT013,Baking powder,Sweeteners & additives,kg,2026-09-01,77,32
+MAT014,Citric acid,Sweeteners & additives,kg,2026-09-01,86,35
+MAT015,Cocoa powder,Sweeteners & additives,kg,2026-09-01,139,64
+MAT016,Vanilla powder,Sweeteners & additives,kg,2026-09-01,47,20
+MAT017,Soybean oil,Oils & liquids,L,2026-09-01,864,238
+MAT018,Palm oil,Oils & liquids,L,2026-09-01,944,326
+MAT019,Sunflower oil,Oils & liquids,L,2026-09-01,398,158
+MAT020,Glucose syrup,Oils & liquids,L,2026-09-01,235,103
+MAT021,Food-grade vinegar,Oils & liquids,L,2026-09-01,204,118
+MAT022,Fruit concentrate,Oils & liquids,L,2026-09-01,142,61
+MAT023,Skim milk powder,Dairy & proteins,kg,2026-09-01,212,114
+MAT024,Whole milk powder,Dairy & proteins,kg,2026-09-01,256,79
+MAT025,Whey powder,Dairy & proteins,kg,2026-09-01,196,101
+MAT026,Egg powder,Dairy & proteins,kg,2026-09-01,97,19
+MAT027,Soy protein,Dairy & proteins,kg,2026-09-01,132,76
+MAT028,Creamer powder,Dairy & proteins,kg,2026-09-01,213,67
+MAT029,Chilli powder,Spices & flavours,kg,2026-09-01,131,67
+MAT030,Turmeric powder,Spices & flavours,kg,2026-09-01,184,67
+MAT031,Cumin powder,Spices & flavours,kg,2026-09-01,89,39
+MAT032,Coriander powder,Spices & flavours,kg,2026-09-01,152,43
+MAT033,Black pepper,Spices & flavours,kg,2026-09-01,34,24
+MAT034,Ginger powder,Spices & flavours,kg,2026-09-01,58,29
+MAT035,Garlic powder,Spices & flavours,kg,2026-09-01,115,35
+MAT036,Mixed spice,Spices & flavours,kg,2026-09-01,83,33
+MAT037,250 ml PET bottle,Packaging,pcs,2026-09-01,5988,2355
+MAT038,500 ml PET bottle,Packaging,pcs,2026-09-01,4504,1685
+MAT039,1 L PET bottle,Packaging,pcs,2026-09-01,2027,1422
+MAT040,Bottle cap 28 mm,Packaging,pcs,2026-09-01,6814,2060
+MAT041,Bottle cap 38 mm,Packaging,pcs,2026-09-01,5740,2606
+MAT042,250 g biscuit pouch,Packaging,pcs,2026-09-01,9828,2217
+MAT043,100 g snack pouch,Packaging,pcs,2026-09-01,7516,2615
+MAT044,500 g flour pouch,Packaging,pcs,2026-09-01,4677,1730
+MAT045,1 kg flour pouch,Packaging,pcs,2026-09-01,3408,1417
+MAT046,Juice label,Packaging,pcs,2026-09-01,7938,2647
+MAT047,Biscuit carton,Packaging,pcs,2026-09-01,1116,348
+MAT048,Snack carton,Packaging,pcs,2026-09-01,776,433
+MAT049,Juice carton,Packaging,pcs,2026-09-01,987,255
+MAT050,Shrink wrap sheet,Packaging,pcs,2026-09-01,4366,1449

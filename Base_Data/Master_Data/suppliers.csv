@@ -1,0 +1,16 @@
+﻿SupplierID,SupplierName,City,SupplyCategory,StandardLeadTimeDays
+SUP001,Simulated Supplier 01,Dhaka,Grains & flour,5
+SUP002,Simulated Supplier 02,Narayanganj,Sweeteners & additives,4
+SUP003,Simulated Supplier 03,Gazipur,Oils & liquids,3
+SUP004,Simulated Supplier 04,Chattogram,Dairy & proteins,8
+SUP005,Simulated Supplier 05,Bogura,Spices & flavours,5
+SUP006,Simulated Supplier 06,Cumilla,Packaging,4
+SUP007,Simulated Supplier 07,Rajshahi,Grains & flour,5
+SUP008,Simulated Supplier 08,Khulna,Sweeteners & additives,9
+SUP009,Simulated Supplier 09,Narsingdi,Oils & liquids,8
+SUP010,Simulated Supplier 10,Tangail,Dairy & proteins,3
+SUP011,Simulated Supplier 11,Mymensingh,Spices & flavours,6
+SUP012,Simulated Supplier 12,Dhaka,Packaging,9
+SUP013,Simulated Supplier 13,Gazipur,Grains & flour,5
+SUP014,Simulated Supplier 14,Narayanganj,Sweeteners & additives,7
+SUP015,Simulated Supplier 15,Chattogram,Oils & liquids,3
